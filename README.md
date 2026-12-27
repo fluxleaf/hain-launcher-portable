@@ -62,3 +62,4 @@ Name every profile after the project, not the game. That one habit saves you fro
 Hain Launcher Portable is a third-party utility. Windows is a trademark of Microsoft Corporation. Game and application names mentioned belong to their respective owners. Behaviour may differ between launcher versions and Windows builds.
 
 <!-- m:8e8dd77a70 -->
+
